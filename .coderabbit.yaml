@@ -1,6 +1,3 @@
-# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 reviews:
-  auto_approvals:
-    enabled: true
-    allow_author_approval: true
-    approve_on_skipped_review: true
+  request_changes_workflow: true
+  allow_author_approval: true

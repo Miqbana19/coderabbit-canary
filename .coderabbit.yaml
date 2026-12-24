@@ -1,0 +1,3 @@
+reviews:
+  request_changes_workflow: true
+  allow_author_approval: true
